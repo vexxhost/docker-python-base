@@ -21,10 +21,10 @@ jobs:
             from: ubuntu:22.04@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb
           - name: ubuntu-cloud-archive
             image-name: python-base-ubuntu-cloud-archive
-            from: ghcr.io/vexxhost/ubuntu-cloud-archive:zed@sha256:c6a92111111caf095ad04edafe48287602f39ce8c12e01b63f988c143908a507
+            from: ghcr.io/vexxhost/ubuntu-cloud-archive:zed@sha256:49b7b71c04f5b31c07a4702effe236e1900ce41931dd179679d8ed8442fe038e
           - name: ubuntu-cloud-archive-legacy
             image-name: python-base
-            from: ghcr.io/vexxhost/ubuntu-cloud-archive:zed@sha256:c6a92111111caf095ad04edafe48287602f39ce8c12e01b63f988c143908a507
+            from: ghcr.io/vexxhost/ubuntu-cloud-archive:zed@sha256:49b7b71c04f5b31c07a4702effe236e1900ce41931dd179679d8ed8442fe038e
           - name: debian
             image-name: python-base-debian
             from: debian:bullseye@sha256:6f519a81440354a85eb592c5f32109ab80605f6b892455983a6f618bf87fabe9
