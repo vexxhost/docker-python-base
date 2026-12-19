@@ -27,7 +27,7 @@ jobs:
             from: ghcr.io/vexxhost/ubuntu-cloud-archive:2025.1@sha256:7c4ee85bab75b1e69392c3fb3ac81752d18bfdbcf9f6672b582f3950a8c68578
           - name: debian
             image-name: python-base-debian
-            from: debian:trixie@sha256:3cda3ca472ce45507a5109c6a3907093e24d9ae67d55954c9a07a45665dafba2
+            from: debian:trixie@sha256:a6a49c76a9f57125e5351d1fabd20e68b6ee5a0d4a2346dc95e793f240f081c9
           - name: rockylinux
             image-name: python-base-rockylinux
             from: rockylinux:9@sha256:03303863808e9cd79f0c58c833db3e5f9cde9f2abe16804a267b05dc54af86e4
