@@ -8,4 +8,5 @@ ENV PATH=/var/lib/openstack/bin:$PATH
 RUN --mount=type=bind,source=bindep.txt,target=/bindep.txt \
     --mount=type=bind,from=ghcr.io/vexxhost/build-utils:latest@sha256:269ad7ec5a1d8417be1f6602bea255c8a6eaacd14db9344aed2f9ec6fa88abb0,source=/bin,target=/build \
     /build/install-bindep-packages
-COPY --from=ghcr.io/vexxhost/uwsgi-shutdown-manager:v0.1.0@sha256:62879f57979d4d270fae5a9f1b78672af9b9a68536e6472baf672180c7f6e4da /uwsgi-shutdown-manager /usr/local/bin/uwsgi-shutdown-manager
+COPY --from=ghcr.io/vexxhost/uwsgi-manager:v0.3.0@sha256:ff32d23323ca499f2b4d8e6ec4b2c4aaae8d2bddc2410d92408e846ef3537d37 /uwsgi-manager /usr/local/bin/uwsgi-manager
+RUN ln -s uwsgi-manager /usr/local/bin/uwsgi-shutdown-manager
